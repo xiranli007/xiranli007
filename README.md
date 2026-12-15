@@ -52,7 +52,7 @@ My research integrates experimental microbiology, microbial ecology, genomics, a
 
 ## Publications
 
-[View my publications on Google Scholar](https://scholar.google.com/citations?user=R1SHLK0AAAAJ&hl=en)
+[View my publications on Google Scholar](https://scholar.google.co.nz/citations?user=R1SHLK0AAAAJ&hl=en&oi=ao)
 
 ---
 
