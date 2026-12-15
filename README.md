@@ -50,10 +50,9 @@ My research integrates experimental microbiology, microbial ecology, genomics, a
 - Studying antimicrobial resistance dissemination and the role of mobile genetic elements.
 - Developing reproducible computational workflows for microbial community and genome characterization.
 
-## Selected publications
+## Publications
 
-- [Water Research (2025)](https://doi.org/10.1016/j.watres.2025.124074) — Temperature, antimicrobial exposure, and resistome dynamics in aquaculture.
-- [International Journal of Food Microbiology (2024)](https://doi.org/10.1016/j.ijfoodmicro.2024.110591) — Microbial communities and transmission across catfish processing environments.
+[View my publications on Google Scholar](https://scholar.google.com/citations?user=R1SHLK0AAAAJ&hl=en)
 
 ---
 
