@@ -24,12 +24,18 @@ My research integrates experimental microbiology, microbial ecology, genomics, a
 | [Statistics for Microbial Bioinformatics](https://github.com/xiranli007/statistics-for-microbial-bioinformatics) | Python-first, literature-driven study guide connecting microbial research questions to statistical inference, model diagnostics, and biological interpretation. Under active development. |
 | [Shotgun Metagenomics with Snakemake](https://github.com/xiranli007/meta_snakemake_workflow) | Modular research workflows for Illumina read preprocessing, taxonomic profiling, metagenome assembly, resistome characterization, and plasmid-associated sequence analysis. |
 
+### Machine learning and deep learning
+
+| Project | Focus |
+| --- | --- |
+| Neural Network Regression Using Pretrained Word Embeddings (ECS 271, Fall 2023) | Collaborative graduate machine learning project. My contribution was a PyTorch multilayer perceptron for single-target and multi-target regression of valence, arousal, dominance, and concreteness from 768-dimensional pretrained word embeddings, including loss-function comparison, K-fold validation, hyperparameter search, and learning-rate scheduling. The original collaborative source repository remains private. |
+| [San Francisco Crime Classification](https://github.com/xiranli007/SF-crime-prediction-analysis) | Applied machine learning course project exploring feature engineering, classical classifiers, hyperparameter tuning, and a PyTorch convolutional neural network. |
+
 ### Software engineering and data science
 
 | Project | Focus |
 | --- | --- |
 | [SQL Inspection Middleware](https://github.com/xiranli007/sql-inspection-middleware) | Python middleware for inspecting Django ORM queries and summarizing query frequency, execution time, and repeated statements. Published on [PyPI](https://pypi.org/project/abb-sql-inpection-tool-v2/). |
-| [San Francisco Crime Classification](https://github.com/xiranli007/SF-crime-prediction-analysis) | Applied machine learning course project exploring feature engineering, classical classifiers, hyperparameter tuning, and a PyTorch convolutional neural network. |
 | [Laboratory Inventory Management System](https://github.com/xiranli007/Lab-Inventory-System-v2) | Full-stack application project combining a Django REST backend and React frontend for laboratory inventory management. |
 
 ## Technical background
